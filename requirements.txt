@@ -1,0 +1,9 @@
+pandas 
+numpy 
+matplotlib 
+yfinance 
+sqlalchemy 
+fastapi 
+uvicorn 
+plotly 
+streamlit
